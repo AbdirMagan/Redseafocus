@@ -1,0 +1,6 @@
+{
+  "name": "Red Sea Focus",
+  "description": "A premium editorial blog platform for Red Sea news, maritime articles, and marine ecology studies. Features built-in Supabase synchronization and Gemini AI-powered drafting assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
